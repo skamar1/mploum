@@ -7,6 +7,16 @@
 
 h1, h2 { font-variation-settings: "opsz" var(--display-optical); }
 
+:root { --drip: clamp(4.25rem, 8vw, 6.25rem); }
+
+body::before {
+  content: "";
+  display: block;
+  height: var(--drip);
+  pointer-events: none;
+  background: url("assets/drip.svg") center top / auto 100% repeat-x;
+}
+
 .nav {
   display: flex;
   align-items: center;
