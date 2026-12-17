@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mploum, Ασήμι</title>
+  <meta name="description" content="Καφές, παγωτό, προφιτερόλ και αλμυρό στο mploum, στο Ασήμι.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Playfair+Display:ital,opsz,wght@0,5..120,400;1,5..120,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <link rel="preload" href="assets/logo.svg" as="image">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <script>
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches === false) {
+      document.documentElement.classList.add("opening");
+    }
+  </script>
+  <div class="veil" id="veil">
+    <div class="veil-lockup">
+      <img src="assets/logo.svg" alt="" width="1164" height="1168">
+    </div>
+  </div>
+  <header class="nav container">
+    <a class="logo" href="./"><img src="assets/logo.svg" alt="mploum" width="1164" height="1168"></a>
+    <nav class="links" aria-label="Σελίδα">
+      <a href="#serviroume">Τι σερβίρουμε</a>
+      <a href="#filosofia">Φιλοσοφία</a>
+      <a href="katalogos/">Κατάλογος</a>
+      <a href="#episkepsi">Ασήμι</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <h1>Το mploum στο Ασήμι</h1>
+        <p class="lead">Καφές, παγωτό, προφιτερόλ, βάφλες και αλμυρό.</p>
+        <p class="tag">Have an ice day.</p>
+        <a class="btn" href="#serviroume">Τι σερβίρουμε</a>
+        <a class="textlink" href="katalogos/">Άνοιξε τον κατάλογο</a>
+      </div>
+      <figure class="plate">
+        <div class="window" id="window">
+          <div class="layer on" id="pane-a">
+            <img src="assets/pages/04.jpg" width="1055" height="1491" alt="Καφές και ροφήματα" fetchpriority="high">
+          </div>
+          <div class="layer" id="pane-b">
+            <img src="assets/pages/04.jpg" width="1055" height="1491" alt="" aria-hidden="true">
+          </div>
+          <div class="meter" id="meter"></div>
+        </div>
+        <figcaption>
+          <button class="turn" type="button" id="hold">Παύση</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="board-wrap" id="serviroume">
+      <div class="container">
+        <h2>Τι σερβίρουμε</h2>
+        <p class="lead">Οι τιμές γράφονται στο μαγαζί. Εδώ είναι το τι υπάρχει.</p>
+        <div class="menu-grid">
+          <nav class="menu" id="menu" aria-label="Τι σερβίρουμε">
+            <a class="menu-item is-on" href="katalogos/#p=5" data-src="assets/pages/05.jpg" data-alt="Καφές">
+              <span class="menu-name">Καφές</span>
+              <span class="menu-line">Espresso, freddo, cappuccino, latte, ελληνικός, φραπέ και affogato.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=6" data-src="assets/pages/06.jpg" data-alt="Ροφήματα">
+              <span class="menu-name">Ροφήματα</span>
+              <span class="menu-line">Σοκολάτα, τσάι και χυμοί.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=7" data-src="assets/pages/07.jpg" data-alt="Milkshake">
+              <span class="menu-name">Milkshake</span>
+              <span class="menu-line">Κλασικά και freakshake.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=8" data-src="assets/pages/08.jpg" data-alt="Bubble tea και γρανίτα">
+              <span class="menu-name">Bubble tea και γρανίτα</span>
+              <span class="menu-line">Βάση, σιρόπι, πέρλες και γρανίτες.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=13" data-src="assets/pages/13.jpg" data-alt="Παγωτό">
+              <span class="menu-name">Παγωτό</span>
+              <span class="menu-line">Μία, δύο ή τρεις μπάλες. Στο κύπελλο, πραλίνα και δύο toppings.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=14" data-src="assets/pages/14.jpg" data-alt="Προφιτερόλ">
+              <span class="menu-name">Προφιτερόλ</span>
+              <span class="menu-line">Ατομικό, μισό κιλό ή ένα κιλό.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=16" data-src="assets/pages/16.jpg" data-alt="Γλυκό και αλμυρό">
+              <span class="menu-name">Γλυκό και αλμυρό</span>
+              <span class="menu-line">Λουκουμάδες, βάφλες, κρέπες και σάντουιτς.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=21" data-src="assets/pages/21.jpg" data-alt="Σνακ και σαλάτες">
+              <span class="menu-name">Σνακ και σαλάτες</span>
+              <span class="menu-line">Club, burger, κοτομπουκιές και σαλάτες.</span>
+            </a>
+            <a class="menu-item" href="katalogos/#p=22" data-src="assets/pages/22.jpg" data-alt="Αναψυκτικά">
+              <span class="menu-name">Αναψυκτικά</span>
+              <span class="menu-line">Αναψυκτικά, χυμοί και μπύρες.</span>
+            </a>
+          </nav>
+          <figure class="menu-view">
+            <img id="menu-shot" src="assets/pages/05.jpg" width="1055" height="1491" alt="Καφές">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="credo" id="filosofia">
+      <div class="container credo-grid">
+        <h2>Η ποιότητα πάνω από την πολυπλοκότητα.</h2>
+        <div>
+          <p>Φρέσκα υλικά, αυθεντικές γεύσεις, όμορφες στιγμές.</p>
+          <p>Από τον πρωινό καφέ μέχρι το παγωτό, ό,τι σερβίρεται είναι για να το απολαύσεις, να το μοιραστείς και να το θυμάσαι.</p>
+          <p>Με μεράκι για τον καλό καφέ, το ποιοτικό παγωτό και τις γλυκές γεύσεις.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="code" id="episkepsi">
+      <div class="container code-grid">
+        <div>
+          <h2>Στο Ασήμι</h2>
+          <p class="lead">Το μαγαζί είναι στο Ασήμι. Πάρε τηλέφωνο ή σκάναρε τον κατάλογο στο τραπέζι.</p>
+          <a class="phone" href="tel:+306983787958">698 378 7958</a>
+          <p class="quiet" id="qr-url"></p>
+          <button class="btn btn--quiet" type="button" id="save-qr">Αποθήκευση QR</button>
+        </div>
+        <div class="qr" id="qr"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container foot-row">
+      <a class="logo" href="./"><img src="assets/logo.svg" alt="mploum" width="1164" height="1168"></a>
+      <p class="foot-place">Ασήμι</p>
+      <a href="katalogos/">Κατάλογος</a>
+      <a class="foot-phone" href="tel:+306983787958">698 378 7958</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var veil = document.getElementById("veil");
+      if (!veil) return;
+      if (!root.classList.contains("opening")) {
+        veil.remove();
+        return;
+      }
+      var lock = veil.querySelector(".veil-lockup");
+      var target = document.querySelector(".nav .logo");
+      var mark = 940 / 1168;
+      var closed = false;
+
+      function finish() {
+        if (closed) return;
+        closed = true;
+        root.classList.add("is-in");
+        root.classList.remove("opening");
+        veil.remove();
+      }
+
+      function fly() {
+        var first = lock.getBoundingClientRect();
+        var last = target.getBoundingClientRect();
+        if (first.width < 2 || last.width < 2) {
+          finish();
+          return;
+        }
+        var scale = last.width / first.width;
+        lock.style.transformOrigin = "top left";
+        lock.style.transition = "transform 760ms cubic-bezier(0.77, 0, 0.18, 1)";
+        void lock.offsetWidth;
+        lock.style.transform = "translate3d(" + (last.left - first.left) + "px," + (last.top - first.top) + "px,0) scale(" + scale + ")";
+        var landed = false;
+        lock.addEventListener("transitionend", function (event) {
+          if (landed || event.propertyName !== "transform") return;
+          landed = true;
+          finish();
+        });
+        window.setTimeout(function () {
+          if (!landed) finish();
+        }, 1000);
+      }
+
+      window.setTimeout(function () {
+        veil.classList.add("is-crop");
+        var rect = lock.getBoundingClientRect();
+        lock.style.height = rect.height + "px";
+        void lock.offsetHeight;
+        lock.style.height = (rect.width * mark) + "px";
+        var cropped = false;
+        lock.addEventListener("transitionend", function (event) {
+          if (cropped || event.propertyName !== "height") return;
+          cropped = true;
+          fly();
+        });
+        window.setTimeout(function () {
+          if (!cropped) fly();
+        }, 560);
+      }, 1480);
+    })();
+  </script>
+  <script src="assets/js/qrcode.js"></script>
+  <script>
+    const shots = [
+      ["assets/pages/04.jpg", "Καφές και ροφήματα"],
+      ["assets/pages/13.jpg", "Gelato, μπάλες και κύπελλο"],
+      ["assets/pages/15.jpg", "Προφιτερόλ"]
+    ];
+    const windowEl = document.getElementById("window");
+    const meter = document.getElementById("meter");
+    const layers = [document.getElementById("pane-a"), document.getElementById("pane-b")];
+    const hold = document.getElementById("hold");
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let shot = 0;
+    let front = 0;
+    let held = false;
+
+    function showShot(i) {
+      const next = layers[1 - front];
+      const prev = layers[front];
+      const img = next.querySelector("img");
+      const prevImg = prev.querySelector("img");
+      let shown = false;
+      const reveal = () => {
+        if (shown) return;
+        shown = true;
+        img.alt = shots[i][1];
+        prevImg.alt = "";
+        img.removeAttribute("aria-hidden");
+        prevImg.setAttribute("aria-hidden", "true");
+        prev.classList.remove("on");
+        prev.classList.add("is-out");
+        next.classList.remove("is-out");
+        next.classList.add("on");
+        front = 1 - front;
+        shot = i;
+        window.setTimeout(() => prev.classList.remove("is-out"), 720);
+        windowEl.classList.remove("is-playing");
+        void windowEl.offsetWidth;
+        if (!held && !reduce) windowEl.classList.add("is-playing");
+      };
+      const target = shots[i][0];
+      if (img.getAttribute("src") === target && img.complete) {
+        reveal();
+        return;
+      }
+      img.addEventListener("load", reveal, { once: true });
+      img.src = target;
+      if (img.complete && img.naturalWidth) reveal();
+    }
+
+    function sync() {
+      windowEl.classList.toggle("is-paused", held || reduce);
+      if (!held && !reduce) windowEl.classList.add("is-playing");
+    }
+
+    meter.addEventListener("animationend", (event) => {
+      if (event.animationName !== "meter" || held || reduce) return;
+      showShot((shot + 1) % shots.length);
+    });
+
+    hold.hidden = reduce;
+    if (!reduce) {
+      hold.addEventListener("click", () => {
+        held = !held;
+        hold.textContent = held ? "Συνέχεια" : "Παύση";
+        sync();
+      });
+      sync();
+    }
+
+    const menuItems = [...document.querySelectorAll(".menu-item")];
+    const menuShot = document.getElementById("menu-shot");
+    const canHover = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+    function showItem(item) {
+      menuItems.forEach((el) => el.classList.toggle("is-on", el === item));
+      const src = item.dataset.src;
+      if (menuShot.getAttribute("src") !== src) {
+        menuShot.src = src;
+        menuShot.alt = item.dataset.alt;
+      }
+    }
+
+    menuItems.forEach((item) => {
+      const preload = new Image();
+      preload.src = item.dataset.src;
+      if (canHover) item.addEventListener("pointerenter", () => showItem(item));
+      item.addEventListener("focus", () => showItem(item));
+      item.addEventListener("click", (event) => {
+        if (canHover || item.classList.contains("is-on")) return;
+        event.preventDefault();
+        showItem(item);
+      });
+    });
+
+    if (!reduce && "IntersectionObserver" in window) {
+      document.documentElement.classList.add("motion");
+      const seen = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("rise");
+          seen.unobserve(entry.target);
+        });
+      }, { threshold: 0.18 });
+      document.querySelectorAll(".menu-grid, .credo-grid, .code-grid").forEach((el) => seen.observe(el));
+    }
+
+    const url = new URL("katalogos/", location.href).href;
+    const box = document.getElementById("qr");
+    document.getElementById("qr-url").textContent = url;
+    const code = qrcode(0, "M");
+    code.addData(url);
+    code.make();
+    box.innerHTML = code.createSvgTag({
+      cellSize: 4,
+      margin: 2,
+      scalable: true,
+      title: "Κατάλογος mploum",
+      alt: "QR που ανοίγει τον κατάλογο"
+    });
+    document.getElementById("save-qr").addEventListener("click", () => {
+      const svg = box.querySelector("svg");
+      const blob = new Blob([svg.outerHTML], { type: "image/svg+xml" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "mploum-katalogos-qr.svg";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  </script>
+</body>
+</html>
