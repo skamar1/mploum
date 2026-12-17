@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Τιμές, mploum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500&family=Playfair+Display:ital,opsz,wght@0,5..120,400;1,5..120,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="nav container">
+    <a class="logo" href="../"><img src="../assets/logo.svg" alt="mploum" width="1164" height="1168"></a>
+    <nav class="links" aria-label="Σελίδα">
+      <a href="../katalogos/">Κατάλογος</a>
+    </nav>
+  </header>
+  <main class="admin container">
+    <h1>Τιμές</h1>
+    <p class="lead">Γράψε την τιμή όπως θα φανεί στον κατάλογο, για παράδειγμα 2,50&nbsp;€. Κενή τιμή δεν εμφανίζεται.</p>
+    <label class="visually-hidden" for="find">Εύρεση προϊόντος</label>
+    <input class="admin-find" id="find" type="search" placeholder="Εύρεση προϊόντος" autocomplete="off">
+    <div id="pages"></div>
+    <div class="admin-save">
+      <button class="btn" type="button" id="save">Αποθήκευση</button>
+      <p id="status" role="status"></p>
+    </div>
+    <details class="admin-note">
+      <summary>Σύνδεση για αποθήκευση</summary>
+      <p>Η αποθήκευση γράφει τις τιμές στο GitHub, για να τις βλέπουν όλοι στον κατάλογο. Το token μένει μόνο σε αυτόν τον browser.</p>
+      <p>Φτιάξε ένα fine-grained token στο <a href="https://github.com/settings/personal-access-tokens/new">GitHub</a>, μόνο για το αποθετήριο mploum, με δικαίωμα Contents: Read and write. Επικόλλησέ το εδώ μία φορά.</p>
+      <label class="visually-hidden" for="token">Token</label>
+      <input class="admin-find" id="token" type="password" autocomplete="off" placeholder="github token">
+      <p><button class="btn btn--quiet" type="button" id="forget">Ξέχασε το token</button></p>
+    </details>
+  </main>
+  <script>
+    const TOKEN_KEY = "mploum-prices-token";
+    const repo = "skamar1/mploum";
+    const status = document.getElementById("status");
+    const tokenInput = document.getElementById("token");
+    let doc = null;
+
+    tokenInput.value = localStorage.getItem(TOKEN_KEY) || "";
+    tokenInput.addEventListener("change", () => {
+      const value = tokenInput.value.trim();
+      if (value) localStorage.setItem(TOKEN_KEY, value);
+      else localStorage.removeItem(TOKEN_KEY);
+    });
+    document.getElementById("forget").addEventListener("click", () => {
+      localStorage.removeItem(TOKEN_KEY);
+      tokenInput.value = "";
+      status.textContent = "Το token σβήστηκε από αυτόν τον browser.";
+    });
+
+    function draw() {
+      const root = document.getElementById("pages");
+      root.replaceChildren();
+      doc.pages.forEach((entry) => {
+        const section = document.createElement("details");
+        section.className = "admin-page";
+        const summary = document.createElement("summary");
+        summary.textContent = `${entry.page}. ${entry.title}`;
+        section.append(summary);
+        let group = "";
+        entry.items.forEach((item) => {
+          if (item.group && item.group !== group) {
+            const heading = document.createElement("p");
+            heading.className = "admin-group";
+            heading.textContent = item.group;
+            section.append(heading);
+            group = item.group;
+          }
+          const row = document.createElement("label");
+          row.className = "admin-item";
+          row.dataset.name = `${item.name} ${item.group || ""}`.toLowerCase();
+          const name = document.createElement("span");
+          name.textContent = item.name;
+          const input = document.createElement("input");
+          input.id = item.id;
+          input.value = item.price;
+          input.autocomplete = "off";
+          input.setAttribute("aria-label", item.name);
+          row.append(name, input);
+          section.append(row);
+        });
+        root.append(section);
+      });
+    }
+
+    document.getElementById("find").addEventListener("input", (event) => {
+      const query = event.target.value.trim().toLowerCase();
+      document.querySelectorAll(".admin-page").forEach((section) => {
+        let visible = 0;
+        section.querySelectorAll(".admin-item").forEach((row) => {
+          const show = !query || row.dataset.name.includes(query);
+          row.hidden = !show;
+          if (show) visible += 1;
+        });
+        let groupHasItem = false;
+        [...section.children].reverse().forEach((node) => {
+          if (node.classList.contains("admin-item")) groupHasItem = groupHasItem || !node.hidden;
+          if (node.classList.contains("admin-group")) {
+            node.hidden = !groupHasItem;
+            groupHasItem = false;
+          }
+        });
+        section.hidden = visible === 0;
+        if (query && visible) section.open = true;
+      });
+    });
+
+    function collect() {
+      const next = structuredClone(doc);
+      next.pages.forEach((entry) => {
+        entry.items.forEach((item) => {
+          const input = document.getElementById(item.id);
+          item.price = input ? input.value.trim() : item.price;
+        });
+      });
+      return next;
+    }
+
+    function encode(text) {
+      const bytes = new TextEncoder().encode(text);
+      let binary = "";
+      bytes.forEach((byte) => {
+        binary += String.fromCharCode(byte);
+      });
+      return btoa(binary);
+    }
+
+    document.getElementById("save").addEventListener("click", async () => {
+      const token = (tokenInput.value || localStorage.getItem(TOKEN_KEY) || "").trim();
+      if (!token) {
+        status.textContent = "Βάλε πρώτα το token, στην ενότητα Σύνδεση.";
+        return;
+      }
+      localStorage.setItem(TOKEN_KEY, token);
+      status.textContent = "Αποθήκευση…";
+      const headers = {
+        Accept: "application/vnd.github+json",
+        Authorization: `Bearer ${token}`,
+        "X-GitHub-Api-Version": "2022-11-28",
+      };
+      try {
+        const current = await fetch(`https://api.github.com/repos/${repo}/contents/prices.json`, { headers });
+        const meta = await current.json();
+        if (!current.ok) {
+          status.textContent = meta.message || "Το token δεν έχει πρόσβαση στο mploum.";
+          return;
+        }
+        const body = JSON.stringify(collect(), null, 2) + "\n";
+        const saved = await fetch(`https://api.github.com/repos/${repo}/contents/prices.json`, {
+          method: "PUT",
+          headers: { ...headers, "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message: "Update prices",
+            content: encode(body),
+            sha: meta.sha,
+            branch: "main",
+          }),
+        });
+        const result = await saved.json();
+        if (!saved.ok) {
+          status.textContent = result.message || "Δεν αποθηκεύτηκε. Ξαναφόρτωσε τη σελίδα και δοκίμασε πάλι.";
+          return;
+        }
+        doc = collect();
+        status.textContent = "Αποθηκεύτηκε. Στον κατάλογο φαίνεται σε ένα λεπτό περίπου.";
+      } catch (error) {
+        status.textContent = "Δεν έγινε η αποθήκευση. Έλεγξε τη σύνδεση.";
+      }
+    });
+
+    fetch("../prices.json", { cache: "no-store" })
+      .then((response) => response.json())
+      .then((data) => {
+        doc = data;
+        draw();
+      })
+      .catch(() => {
+        status.textContent = "Οι τιμές δεν φορτώθηκαν.";
+      });
+  </script>
+</body>
+</html>

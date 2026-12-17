@@ -44,6 +44,39 @@ pages.forEach((title, i) => {
   jumps.append(a);
 });
 
+let priceDoc = null;
+
+function renderPrices() {
+  const box = document.getElementById("prices");
+  const list = document.getElementById("price-list");
+  if (!box || !list) return;
+  const page = priceDoc && priceDoc.pages.find((entry) => entry.page === index + 1);
+  const items = page ? page.items.filter((item) => item.price.trim()) : [];
+  list.replaceChildren();
+  if (!items.length) {
+    box.hidden = true;
+    return;
+  }
+  let group = "";
+  items.forEach((item) => {
+    if (item.group && item.group !== group) {
+      const heading = document.createElement("h3");
+      heading.textContent = item.group;
+      list.append(heading);
+      group = item.group;
+    }
+    const row = document.createElement("div");
+    row.className = "price-row";
+    const name = document.createElement("span");
+    name.textContent = item.name;
+    const value = document.createElement("span");
+    value.textContent = item.price.trim();
+    row.append(name, value);
+    list.append(row);
+  });
+  box.hidden = false;
+}
+
 function paint(i) {
   const n = i + 1;
   const file = String(n).padStart(2, "0");
@@ -58,7 +91,16 @@ function paint(i) {
     if (k === i) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
+  renderPrices();
 }
+
+fetch("../prices.json", { cache: "no-store" })
+  .then((response) => (response.ok ? response.json() : null))
+  .then((data) => {
+    priceDoc = data;
+    renderPrices();
+  })
+  .catch(() => {});
 
 function go(i) {
   const nextIndex = Math.max(0, Math.min(pages.length - 1, i));

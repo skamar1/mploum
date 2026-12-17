@@ -1,0 +1,1320 @@
+{
+  "pages": [
+    {
+      "page": 5,
+      "title": "Καφέδες",
+      "items": [
+        {
+          "id": "p5-espresso",
+          "name": "Espresso",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-diplo-espresso",
+          "name": "Διπλό espresso",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-americano",
+          "name": "Americano",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-cappuccino",
+          "name": "Cappuccino",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-diplo-cappuccino",
+          "name": "Διπλό cappuccino",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-latte",
+          "name": "Latte",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-latte-macchiato",
+          "name": "Latte macchiato",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-nescafe",
+          "name": "Nescafé",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-ellinikos-monos",
+          "name": "Ελληνικός μονός",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-ellinikos-diplos",
+          "name": "Ελληνικός διπλός",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-freddo-espresso",
+          "name": "Freddo espresso",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-freddo-espresso-xl",
+          "name": "Freddo espresso XL",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-freddo-cappuccino",
+          "name": "Freddo cappuccino",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-freddo-cappuccino-xl",
+          "name": "Freddo cappuccino XL",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-frappe",
+          "name": "Φραπέ",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-frappe-pagoto",
+          "name": "Φραπέ παγωτό",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-affogato",
+          "name": "Affogato",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-kryo-latte",
+          "name": "Κρύο latte",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-kryo-latte-macchiato",
+          "name": "Κρύο latte macchiato",
+          "price": "",
+          "group": "Καφέδες"
+        },
+        {
+          "id": "p5-freddo-krema",
+          "name": "Freddo κρέμα",
+          "price": "",
+          "group": "Special"
+        },
+        {
+          "id": "p5-frappuccino",
+          "name": "Mploum frappuccino",
+          "price": "",
+          "group": "Special"
+        },
+        {
+          "id": "p5-latte-krema",
+          "name": "Mploum latte κρέμα",
+          "price": "",
+          "group": "Special"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "title": "Σοκολάτα, τσάι, χυμοί",
+      "items": [
+        {
+          "id": "p6-s1",
+          "name": "Deluxe γάλακτος",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s2",
+          "name": "Σοκολάτα bitter",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s3",
+          "name": "Σοκολάτα λευκή",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s4",
+          "name": "Σοκολάτα Black Forest",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s5",
+          "name": "Σοκολάτα καραμέλα και αλάτι Ιμαλαΐων",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s6",
+          "name": "Σοκολάτα φράουλα",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s7",
+          "name": "Σοκολάτα Bueno",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s8",
+          "name": "Σοκολάτα φουντούκι",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s9",
+          "name": "Σοκολάτα πορτοκάλι και κανέλα",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s10",
+          "name": "Σοκολάτα με τσουρέκι και πραλίνα",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s11",
+          "name": "Σοκολάτα μπισκότο Lotus",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-s12",
+          "name": "Λευκή σοκολάτα με βατόμουρο και μύρτιλο",
+          "price": "",
+          "group": "Σοκολάτα"
+        },
+        {
+          "id": "p6-t1",
+          "name": "Μαύρο",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t2",
+          "name": "Πράσινο",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t3",
+          "name": "Χαμομήλι με λεμονόχορτο",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t4",
+          "name": "Χαμομήλι βανίλια μέλι",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t5",
+          "name": "Πράσινο τσάι ρόδι και βατόμουρο",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t6",
+          "name": "Πράσινο τσάι μάνγκο και λίτσι",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t7",
+          "name": "Μαύρο τσάι λεμόνι και λάιμ",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t8",
+          "name": "Μαύρο τσάι φράουλα",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t9",
+          "name": "Μαύρο τσάι βανίλια",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t10",
+          "name": "Μαύρο τσάι καραμέλα",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-t11",
+          "name": "Τσάι κάρδαμο",
+          "price": "",
+          "group": "Τσάι"
+        },
+        {
+          "id": "p6-j1",
+          "name": "Φρέσκος χυμός πορτοκάλι",
+          "price": "",
+          "group": "Χυμοί"
+        },
+        {
+          "id": "p6-j2",
+          "name": "Φρέσκος ανάμεικτος",
+          "price": "",
+          "group": "Χυμοί"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "title": "Milkshakes",
+      "items": [
+        {
+          "id": "p7-400",
+          "name": "Κλασικό, 400 ml",
+          "price": "",
+          "group": "Κλασικά"
+        },
+        {
+          "id": "p7-600",
+          "name": "Κλασικό, 600 ml",
+          "price": "",
+          "group": "Κλασικά"
+        },
+        {
+          "id": "p7-1000",
+          "name": "Κλασικό, 1000 ml",
+          "price": "",
+          "group": "Κλασικά"
+        },
+        {
+          "id": "p7-freak",
+          "name": "Freakshake, 600 ml",
+          "price": "",
+          "group": "Freakshake"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "title": "Bubble tea και γρανίτες",
+      "items": [
+        {
+          "id": "p8-bubble",
+          "name": "Bubble tea",
+          "price": ""
+        },
+        {
+          "id": "p8-granita",
+          "name": "Γρανίτα",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "title": "Κουτιά",
+      "items": [
+        {
+          "id": "p10-coffee",
+          "name": "Coffee Break Box",
+          "price": ""
+        },
+        {
+          "id": "p10-mini",
+          "name": "Mini Box",
+          "price": ""
+        },
+        {
+          "id": "p10-the",
+          "name": "The Box",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "title": "Gelato",
+      "items": [
+        {
+          "id": "p13-1",
+          "name": "1 μπάλα",
+          "price": "",
+          "group": "Μπάλες"
+        },
+        {
+          "id": "p13-2",
+          "name": "2 μπάλες",
+          "price": "",
+          "group": "Μπάλες"
+        },
+        {
+          "id": "p13-3",
+          "name": "3 μπάλες",
+          "price": "",
+          "group": "Μπάλες"
+        },
+        {
+          "id": "p13-c1",
+          "name": "Κύπελλο, 1 μπάλα",
+          "price": "",
+          "group": "Κύπελλο"
+        },
+        {
+          "id": "p13-c2",
+          "name": "Κύπελλο, 2 μπάλες",
+          "price": "",
+          "group": "Κύπελλο"
+        },
+        {
+          "id": "p13-c3",
+          "name": "Κύπελλο, 3 μπάλες",
+          "price": "",
+          "group": "Κύπελλο"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "title": "Προφιτερόλ",
+      "items": [
+        {
+          "id": "p14-atomiko",
+          "name": "Ατομικό",
+          "price": ""
+        },
+        {
+          "id": "p14-miso",
+          "name": "Μισό κιλό",
+          "price": ""
+        },
+        {
+          "id": "p14-kilo",
+          "name": "Ένα κιλό",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "title": "Προφιτερόλ, γεύσεις",
+      "items": [
+        {
+          "id": "p15-classic",
+          "name": "Classic",
+          "price": ""
+        },
+        {
+          "id": "p15-bueno",
+          "name": "Bueno",
+          "price": ""
+        },
+        {
+          "id": "p15-lotus",
+          "name": "Crazy Lotus",
+          "price": ""
+        },
+        {
+          "id": "p15-pistachio",
+          "name": "Pistachio Lava",
+          "price": ""
+        },
+        {
+          "id": "p15-forest",
+          "name": "Black Forest",
+          "price": ""
+        },
+        {
+          "id": "p15-banoffee",
+          "name": "Banoffee",
+          "price": ""
+        },
+        {
+          "id": "p15-oreo",
+          "name": "Oreo Trouble",
+          "price": ""
+        },
+        {
+          "id": "p15-snickers",
+          "name": "Snickers Please",
+          "price": ""
+        },
+        {
+          "id": "p15-lilla",
+          "name": "Lilla Love",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "title": "Λουκουμάδες",
+      "items": [
+        {
+          "id": "p17-1",
+          "name": "All time Classic",
+          "price": ""
+        },
+        {
+          "id": "p17-2",
+          "name": "Chocco Mploum Special",
+          "price": ""
+        },
+        {
+          "id": "p17-3",
+          "name": "Classic Chocco",
+          "price": ""
+        },
+        {
+          "id": "p17-4",
+          "name": "Oreo Trouble",
+          "price": ""
+        },
+        {
+          "id": "p17-5",
+          "name": "Amazing Lilla",
+          "price": ""
+        },
+        {
+          "id": "p17-6",
+          "name": "Crazy Lotus",
+          "price": ""
+        },
+        {
+          "id": "p17-7",
+          "name": "Ferrero Passion",
+          "price": ""
+        },
+        {
+          "id": "p17-8",
+          "name": "Bueno Fire",
+          "price": ""
+        },
+        {
+          "id": "p17-9",
+          "name": "Dubai Style",
+          "price": ""
+        },
+        {
+          "id": "p17-10",
+          "name": "Banoffee Day",
+          "price": ""
+        },
+        {
+          "id": "p17-11",
+          "name": "Snickers Please",
+          "price": ""
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "title": "Βάφλες και κρέπες",
+      "items": [
+        {
+          "id": "p18-w1",
+          "name": "Βάφλα με ζάχαρη και κανέλα",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w2",
+          "name": "Βάφλα με κλασική πραλίνα",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w3",
+          "name": "Βάφλα με κλασική πραλίνα και 1 μπάλα παγωτό",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w4",
+          "name": "Βάφλα με κλασική πραλίνα και φρούτα",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w5",
+          "name": "Oreo Trouble",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w6",
+          "name": "Crazy Lotus",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w7",
+          "name": "Ferrero Passion",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w8",
+          "name": "Red Passion",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w9",
+          "name": "Bueno Explosion",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w10",
+          "name": "Choco Mploum",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w11",
+          "name": "Snickers Please",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w12",
+          "name": "Amazing Lilla",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w13",
+          "name": "Black Forest",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-w14",
+          "name": "Dubai Style",
+          "price": "",
+          "group": "Βάφλες"
+        },
+        {
+          "id": "p18-c1",
+          "name": "Κρέπα με κλασική πραλίνα",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c2",
+          "name": "Κρέπα με κλασική πραλίνα και μπισκότο",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c3",
+          "name": "Κρέπα με κλασική πραλίνα και φρούτα",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c4",
+          "name": "Κρέπα με μέλι, κανέλα και καρύδια",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c5",
+          "name": "Oreo Trouble",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c6",
+          "name": "Crazy Lotus",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c7",
+          "name": "Dubai Style",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c8",
+          "name": "Red Passion",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c9",
+          "name": "Bueno Explosion",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c10",
+          "name": "Ferrero Passion",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c11",
+          "name": "Choco Mploum",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c12",
+          "name": "Snickers Please",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        },
+        {
+          "id": "p18-c13",
+          "name": "Amazing Lilla",
+          "price": "",
+          "group": "Κρέπες ή πανκέικ"
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "title": "Φτιάξε το δικό σου",
+      "items": [
+        {
+          "id": "p19-b1",
+          "name": "Βάφλα",
+          "price": "",
+          "group": "Βάση"
+        },
+        {
+          "id": "p19-b2",
+          "name": "Κρέπα",
+          "price": "",
+          "group": "Βάση"
+        },
+        {
+          "id": "p19-b3",
+          "name": "Πανκέικ",
+          "price": "",
+          "group": "Βάση"
+        },
+        {
+          "id": "p19-b4",
+          "name": "Λουκουμάς",
+          "price": "",
+          "group": "Βάση"
+        },
+        {
+          "id": "p19-y1",
+          "name": "Μπισκότο Πτι Μπερ",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y2",
+          "name": "Μπισκότο Oreo",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y3",
+          "name": "Μπισκότο Lotus",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y4",
+          "name": "Αμύγδαλο",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y5",
+          "name": "Φιστίκι",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y6",
+          "name": "Φουντούκι",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y7",
+          "name": "Φιστίκι Αιγίνης",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y8",
+          "name": "Καρύδια",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y9",
+          "name": "Ινδοκάρυδο",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y10",
+          "name": "Smarties",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y11",
+          "name": "Τραγανό ρύζι σοκολάτας",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-y12",
+          "name": "Κομματάκια μπράουνι",
+          "price": "",
+          "group": "Υλικά"
+        },
+        {
+          "id": "p19-ice",
+          "name": "Μία μπάλα παγωτό",
+          "price": "",
+          "group": "Παγωτό"
+        },
+        {
+          "id": "p19-f1",
+          "name": "Μπανάνα",
+          "price": "",
+          "group": "Φρέσκα φρούτα"
+        },
+        {
+          "id": "p19-f2",
+          "name": "Φράουλα",
+          "price": "",
+          "group": "Φρέσκα φρούτα"
+        },
+        {
+          "id": "p19-p1",
+          "name": "Πραλίνα φουντουκιού",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p2",
+          "name": "Πραλίνα υγείας",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p3",
+          "name": "Πραλίνα Bueno",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p4",
+          "name": "Πραλίνα φιστίκι",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p5",
+          "name": "Πραλίνα φράουλα",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p6",
+          "name": "Πραλίνα Ferrero",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p7",
+          "name": "Πραλίνα Lotus",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p8",
+          "name": "Πραλίνα σοκοφρέτα",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p9",
+          "name": "Πραλίνα μπανάνα",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p10",
+          "name": "Πραλίνα λευκή Oreo",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p11",
+          "name": "Πραλίνα γάλακτος Oreo",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p12",
+          "name": "Καραμέλα βουτύρου",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p13",
+          "name": "Μέλι",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-p14",
+          "name": "Φιστικοβούτυρο",
+          "price": "",
+          "group": "Πραλίνες"
+        },
+        {
+          "id": "p19-m1",
+          "name": "Caprice",
+          "price": "",
+          "group": "Premium υλικά"
+        },
+        {
+          "id": "p19-m2",
+          "name": "Bueno σοκολάτα",
+          "price": "",
+          "group": "Premium υλικά"
+        },
+        {
+          "id": "p19-m3",
+          "name": "Snickers",
+          "price": "",
+          "group": "Premium υλικά"
+        },
+        {
+          "id": "p19-m4",
+          "name": "Twix",
+          "price": "",
+          "group": "Premium υλικά"
+        },
+        {
+          "id": "p19-m5",
+          "name": "Kinder σοκολάτα",
+          "price": "",
+          "group": "Premium υλικά"
+        },
+        {
+          "id": "p19-m6",
+          "name": "Bounty",
+          "price": "",
+          "group": "Premium υλικά"
+        },
+        {
+          "id": "p19-m7",
+          "name": "Lilla Pause",
+          "price": "",
+          "group": "Premium υλικά"
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "title": "Αλμυρές κρέπες και σάντουιτς",
+      "items": [
+        {
+          "id": "p20-c1",
+          "name": "Γαλοπούλα",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-c2",
+          "name": "Ζαμπόν",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-c3",
+          "name": "Ελληνική",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-c4",
+          "name": "Κρητική",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-c5",
+          "name": "Mploum Volcano",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-c6",
+          "name": "Mploum Special",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-c7",
+          "name": "Γιαννιώτικη",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-c8",
+          "name": "Κοτομπουκίτσα",
+          "price": "",
+          "group": "Αλμυρές κρέπες"
+        },
+        {
+          "id": "p20-s1",
+          "name": "Τυρί γαλοπούλα",
+          "price": "",
+          "group": "Σάντουιτς"
+        },
+        {
+          "id": "p20-s2",
+          "name": "Τυρί ζαμπόν",
+          "price": "",
+          "group": "Σάντουιτς"
+        },
+        {
+          "id": "p20-s3",
+          "name": "Special",
+          "price": "",
+          "group": "Σάντουιτς"
+        },
+        {
+          "id": "p20-s4",
+          "name": "Κοτομπουκιά",
+          "price": "",
+          "group": "Σάντουιτς"
+        },
+        {
+          "id": "p20-s5",
+          "name": "Κοτόπουλο μπάρμπεκιου",
+          "price": "",
+          "group": "Σάντουιτς"
+        },
+        {
+          "id": "p20-s6",
+          "name": "Μεσογειακό",
+          "price": "",
+          "group": "Σάντουιτς"
+        },
+        {
+          "id": "p20-s7",
+          "name": "Κρητικό",
+          "price": "",
+          "group": "Σάντουιτς"
+        }
+      ]
+    },
+    {
+      "page": 21,
+      "title": "Snack και σαλάτες",
+      "items": [
+        {
+          "id": "p21-n1",
+          "name": "Club Sandwich",
+          "price": "",
+          "group": "Snack"
+        },
+        {
+          "id": "p21-n2",
+          "name": "Chicken Club",
+          "price": "",
+          "group": "Snack"
+        },
+        {
+          "id": "p21-n3",
+          "name": "Classic Burger",
+          "price": "",
+          "group": "Snack"
+        },
+        {
+          "id": "p21-n4",
+          "name": "Bacon Burger",
+          "price": "",
+          "group": "Snack"
+        },
+        {
+          "id": "p21-n5",
+          "name": "Κοτομπουκιές",
+          "price": "",
+          "group": "Snack"
+        },
+        {
+          "id": "p21-n6",
+          "name": "Πατάτες τηγανιτές",
+          "price": "",
+          "group": "Snack"
+        },
+        {
+          "id": "p21-a1",
+          "name": "Special",
+          "price": "",
+          "group": "Σαλάτες"
+        },
+        {
+          "id": "p21-a2",
+          "name": "Chicken Caesar",
+          "price": "",
+          "group": "Σαλάτες"
+        },
+        {
+          "id": "p21-a3",
+          "name": "Τονοσαλάτα",
+          "price": "",
+          "group": "Σαλάτες"
+        },
+        {
+          "id": "p21-a4",
+          "name": "Ελληνική mix",
+          "price": "",
+          "group": "Σαλάτες"
+        }
+      ]
+    },
+    {
+      "page": 22,
+      "title": "Αναψυκτικά, χυμοί, μπύρες",
+      "items": [
+        {
+          "id": "p22-d1",
+          "name": "Coca-Cola",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d2",
+          "name": "Coca-Cola Zero",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d3",
+          "name": "Coca-Cola Light",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d4",
+          "name": "Sprite",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d5",
+          "name": "Fanta πορτοκάλι",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d6",
+          "name": "Fanta λεμόνι",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d7",
+          "name": "Schweppes σόδα",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d8",
+          "name": "Schweppes τόνικ",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d9",
+          "name": "Schweppes pink grapefruit",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d10",
+          "name": "Schweppes ρόδι",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d11",
+          "name": "Ice tea ροδάκινο",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d12",
+          "name": "Ice tea λεμόνι",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d13",
+          "name": "Iced tea φράουλα",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d14",
+          "name": "Iced tea berries",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d15",
+          "name": "Red Bull",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d16",
+          "name": "Red Bull χωρίς ζάχαρη",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d17",
+          "name": "Hell",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d18",
+          "name": "Νερό 500 ml",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d19",
+          "name": "Ανθρακούχο νερό",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-d20",
+          "name": "Ανθρακούχο νερό λεμόνι",
+          "price": "",
+          "group": "Αναψυκτικά"
+        },
+        {
+          "id": "p22-j1",
+          "name": "Amita πορτοκάλι",
+          "price": "",
+          "group": "Χυμοί"
+        },
+        {
+          "id": "p22-j2",
+          "name": "Amita motion",
+          "price": "",
+          "group": "Χυμοί"
+        },
+        {
+          "id": "p22-j3",
+          "name": "Amita ροδάκινο",
+          "price": "",
+          "group": "Χυμοί"
+        },
+        {
+          "id": "p22-j4",
+          "name": "Amita λεμόνι",
+          "price": "",
+          "group": "Χυμοί"
+        },
+        {
+          "id": "p22-j5",
+          "name": "Amita λεμόνι γκρέιπφρουτ",
+          "price": "",
+          "group": "Χυμοί"
+        },
+        {
+          "id": "p22-b1",
+          "name": "Πιλή, 330 ml",
+          "price": "",
+          "group": "Μπουκάλι 330 ml"
+        },
+        {
+          "id": "p22-b2",
+          "name": "Άλφα, 330 ml",
+          "price": "",
+          "group": "Μπουκάλι 330 ml"
+        },
+        {
+          "id": "p22-b3",
+          "name": "Amstel, 330 ml",
+          "price": "",
+          "group": "Μπουκάλι 330 ml"
+        },
+        {
+          "id": "p22-b4",
+          "name": "Mythos, 330 ml",
+          "price": "",
+          "group": "Μπουκάλι 330 ml"
+        },
+        {
+          "id": "p22-k1",
+          "name": "Άλφα",
+          "price": "",
+          "group": "Μπύρες"
+        },
+        {
+          "id": "p22-k2",
+          "name": "Fix",
+          "price": "",
+          "group": "Μπύρες"
+        },
+        {
+          "id": "p22-k3",
+          "name": "Μπύρα Radler",
+          "price": "",
+          "group": "Μπύρες"
+        },
+        {
+          "id": "p22-k4",
+          "name": "Μπύρα χωρίς αλκοόλ",
+          "price": "",
+          "group": "Μπύρες"
+        }
+      ]
+    }
+  ]
+}
