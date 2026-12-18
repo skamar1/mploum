@@ -1119,19 +1119,19 @@
         {
           "id": "p22-d1",
           "name": "Coca-Cola",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d2",
           "name": "Coca-Cola Zero",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d3",
           "name": "Coca-Cola Light",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
