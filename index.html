@@ -163,24 +163,76 @@
 
   <!-- Γιορτινές προπαραγγελίες: αφαίρεσε αυτό το <dialog> όταν τελειώσουν οι γιορτές -->
   <dialog class="holiday-dialog" id="giortina-modal" closedby="any" aria-labelledby="giortina-modal-title">
-    <div class="holiday-dialog-body">
-      <div class="holiday-dialog-top">
-        <p class="festive-kicker">Γιορτινές Προπαραγγελίες</p>
-        <button class="holiday-close" type="button" data-close aria-label="Κλείσιμο">×</button>
+    <div class="holiday-poster">
+      <svg class="holiday-ornament holiday-ornament--tl" viewBox="0 0 120 120" aria-hidden="true">
+        <g fill="none" stroke-linecap="round">
+          <path d="M-4,8 C22,12 46,24 68,46" stroke="#2d5a3b" stroke-width="3.5"/>
+          <path d="M12,12 L6,30 M24,16 L16,38 M38,23 L28,44 M50,32 L40,50 M26,14 L44,8 M42,24 L60,18 M54,34 L72,30" stroke="#3c734c" stroke-width="2"/>
+          <path d="M-4,26 C18,32 34,46 44,68" stroke="#c99a45" stroke-width="1.4" opacity="0.75"/>
+          <circle cx="34" cy="48" r="9" fill="#b71c2b" stroke="#f1cf7f" stroke-width="1.2"/>
+          <circle cx="31" cy="45" r="2.2" fill="#f7a8b0" opacity="0.75"/>
+          <circle cx="14" cy="36" r="4" fill="#c72635"/>
+          <circle cx="21" cy="40" r="3.2" fill="#e5b85c"/>
+          <path d="M84,22 L86.5,29 L93.5,31.5 L86.5,34 L84,41 L81.5,34 L74.5,31.5 L81.5,29 Z" fill="#f2cf7c"/>
+        </g>
+      </svg>
+      <svg class="holiday-ornament holiday-ornament--tr" viewBox="0 0 120 120" aria-hidden="true">
+        <g fill="none" stroke-linecap="round">
+          <path d="M124,8 C98,12 74,24 52,46" stroke="#2d5a3b" stroke-width="3.5"/>
+          <path d="M108,12 L114,30 M96,16 L104,38 M82,23 L92,44 M70,32 L80,50 M94,14 L76,8 M78,24 L60,18 M66,34 L48,30" stroke="#3c734c" stroke-width="2"/>
+          <circle cx="84" cy="48" r="9" fill="#b71c2b" stroke="#f1cf7f" stroke-width="1.2"/>
+          <circle cx="81" cy="45" r="2.2" fill="#f7a8b0" opacity="0.75"/>
+          <circle cx="102" cy="36" r="3.6" fill="#e5b85c"/>
+          <path d="M36,20 L38,26 L44,28 L38,30 L36,36 L34,30 L28,28 L34,26 Z" fill="#f2cf7c" opacity="0.85"/>
+        </g>
+      </svg>
+
+      <button class="holiday-close" type="button" data-close aria-label="Κλείσιμο">×</button>
+
+      <div class="holiday-brand">
+        <img src="assets/logo.svg" alt="mploum — Have an ice day" width="1164" height="1168">
+        <p class="holiday-sub">Café · Ζαχαροπλαστείο · Σνακ</p>
       </div>
-      <h1 id="giortina-modal-title">Οι γιορτές γίνονται πιο γλυκές στο <em>mploum!</em></h1>
-      <p class="lead">Δεχόμαστε προπαραγγελίες για τις γιορτινές σας ημέρες και όχι μόνο.</p>
-      <ul class="holiday-highlights">
-        <li><span>Προφιτερόλ σε 6 γεύσεις</span><span>1,5 κιλό</span></li>
-        <li><span>Εκμέκ, Black Forest, Cheesecake &amp; Τιραμισού</span><span>1,4 – 1,5 κιλό</span></li>
-        <li><span>Γαλακτομπούρεκο, Μπακλαβάς, Μους &amp; Μπουγάτσα</span><span>800 γρ. – 1,2 κιλό</span></li>
-        <li><span>Βασιλόπιτα, Κουραμπιέδες &amp; Μελομακάρονα</span><span>Κατά παραγγελία</span></li>
-      </ul>
-      <div class="holiday-dialog-actions">
-        <a class="btn btn--festive" href="giortina/" autofocus>Δες τα γιορτινά γλυκά</a>
-        <a class="holiday-phone" href="tel:+302893032934">28930 32934</a>
+
+      <h1 id="giortina-modal-title">
+        Οι γιορτές γίνονται πιο γλυκές
+        <span class="holiday-brand-line"><span class="holiday-spark" aria-hidden="true">✦</span> στο <em>mploum!</em> <span class="holiday-spark" aria-hidden="true">✦</span></span>
+      </h1>
+
+      <div class="holiday-ribbon">
+        <svg class="holiday-gift" viewBox="0 0 28 28" aria-hidden="true">
+          <rect x="4" y="12" width="20" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <rect x="2.5" y="8" width="23" height="4.5" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M14,8 V25 M14,8 C11,8 8,6.5 8,4.2 C8,2.6 9.8,2 11.4,3.2 C12.8,4.3 13.7,6.2 14,8 Z M14,8 C17,8 20,6.5 20,4.2 C20,2.6 18.2,2 16.6,3.2 C15.2,4.3 14.3,6.2 14,8 Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <strong>Δεχόμαστε προπαραγγελίες</strong>
+          <span>για τις γιορτινές σας ημέρες <em>και όχι μόνο!</em></span>
+        </div>
       </div>
-      <button class="holiday-later" type="button" data-close>Συνέχεια στη σελίδα</button>
+
+      <div class="holiday-box">
+        <div class="holiday-box-head">
+          <h2>Τα γιορτινά μας γλυκά</h2>
+          <span class="holiday-pill">Συσκευασία</span>
+        </div>
+        <ul class="holiday-highlights">
+          <li><span>Προφιτερόλ σε 6 γεύσεις</span><span>1,5 κιλό</span></li>
+          <li><span>Εκμέκ, Black Forest, Cheesecake &amp; Τιραμισού</span><span>1,4 – 1,5 κιλό</span></li>
+          <li><span>Γαλακτομπούρεκο, Μπακλαβάς, Μους &amp; Μπουγάτσα</span><span>800 γρ. – 1,2 κιλό</span></li>
+          <li><span>Βασιλόπιτα, Κουραμπιέδες &amp; Μελομακάρονα</span><span class="holiday-pill holiday-pill--sm">Κατά παραγγελία</span></li>
+        </ul>
+      </div>
+
+      <div class="holiday-cta-area">
+        <a class="holiday-gold-btn" href="giortina/" autofocus>Δες όλα τα γιορτινά γλυκά</a>
+        <p class="holiday-cta-note">Κλείστε έγκαιρα την παραγγελία σας για την ημέρα που επιθυμείτε!</p>
+        <a class="holiday-phone" href="tel:+302893032934">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .58 3.6 1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+          <span>28930 32934</span>
+        </a>
+        <button class="holiday-later" type="button" data-close>Συνέχεια στη σελίδα</button>
+      </div>
     </div>
   </dialog>
 
