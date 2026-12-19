@@ -7,133 +7,133 @@
         {
           "id": "p5-espresso",
           "name": "Espresso",
-          "price": "",
+          "price": "2,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-diplo-espresso",
           "name": "Διπλό espresso",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-americano",
           "name": "Americano",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-cappuccino",
           "name": "Cappuccino",
-          "price": "",
+          "price": "2,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-diplo-cappuccino",
           "name": "Διπλό cappuccino",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-latte",
           "name": "Latte",
-          "price": "",
+          "price": "3,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-latte-macchiato",
           "name": "Latte macchiato",
-          "price": "",
+          "price": "3,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-nescafe",
           "name": "Nescafé",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-ellinikos-monos",
           "name": "Ελληνικός μονός",
-          "price": "",
+          "price": "2,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-ellinikos-diplos",
           "name": "Ελληνικός διπλός",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-freddo-espresso",
           "name": "Freddo espresso",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-freddo-espresso-xl",
           "name": "Freddo espresso XL",
-          "price": "",
+          "price": "3,30 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-freddo-cappuccino",
           "name": "Freddo cappuccino",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-freddo-cappuccino-xl",
           "name": "Freddo cappuccino XL",
-          "price": "",
+          "price": "3,30 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-frappe",
           "name": "Φραπέ",
-          "price": "",
+          "price": "2,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-frappe-pagoto",
           "name": "Φραπέ παγωτό",
-          "price": "",
+          "price": "3,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-affogato",
           "name": "Affogato",
-          "price": "",
+          "price": "3,50 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-kryo-latte",
           "name": "Κρύο latte",
-          "price": "",
+          "price": "3,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-kryo-latte-macchiato",
           "name": "Κρύο latte macchiato",
-          "price": "",
+          "price": "3,00 €",
           "group": "Καφέδες"
         },
         {
           "id": "p5-freddo-krema",
           "name": "Freddo κρέμα",
-          "price": "",
+          "price": "3,50 €",
           "group": "Special"
         },
         {
           "id": "p5-frappuccino",
           "name": "Mploum frappuccino",
-          "price": "",
+          "price": "3,50 €",
           "group": "Special"
         },
         {
           "id": "p5-latte-krema",
           "name": "Mploum latte κρέμα",
-          "price": "",
+          "price": "3,50 €",
           "group": "Special"
         }
       ]
@@ -145,151 +145,151 @@
         {
           "id": "p6-s1",
           "name": "Deluxe γάλακτος",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s2",
           "name": "Σοκολάτα bitter",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s3",
           "name": "Σοκολάτα λευκή",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s4",
           "name": "Σοκολάτα Black Forest",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s5",
           "name": "Σοκολάτα καραμέλα και αλάτι Ιμαλαΐων",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s6",
           "name": "Σοκολάτα φράουλα",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s7",
           "name": "Σοκολάτα Bueno",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s8",
           "name": "Σοκολάτα φουντούκι",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s9",
           "name": "Σοκολάτα πορτοκάλι και κανέλα",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s10",
           "name": "Σοκολάτα με τσουρέκι και πραλίνα",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s11",
           "name": "Σοκολάτα μπισκότο Lotus",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-s12",
           "name": "Λευκή σοκολάτα με βατόμουρο και μύρτιλο",
-          "price": "",
+          "price": "3,00 €",
           "group": "Σοκολάτα"
         },
         {
           "id": "p6-t1",
           "name": "Μαύρο",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t2",
           "name": "Πράσινο",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t3",
           "name": "Χαμομήλι με λεμονόχορτο",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t4",
           "name": "Χαμομήλι βανίλια μέλι",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t5",
           "name": "Πράσινο τσάι ρόδι και βατόμουρο",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t6",
           "name": "Πράσινο τσάι μάνγκο και λίτσι",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t7",
           "name": "Μαύρο τσάι λεμόνι και λάιμ",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t8",
           "name": "Μαύρο τσάι φράουλα",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t9",
           "name": "Μαύρο τσάι βανίλια",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t10",
           "name": "Μαύρο τσάι καραμέλα",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-t11",
           "name": "Τσάι κάρδαμο",
-          "price": "",
+          "price": "2,50 €",
           "group": "Τσάι"
         },
         {
           "id": "p6-j1",
           "name": "Φρέσκος χυμός πορτοκάλι",
-          "price": "",
+          "price": "3,00 €",
           "group": "Χυμοί"
         },
         {
           "id": "p6-j2",
           "name": "Φρέσκος ανάμεικτος",
-          "price": "",
+          "price": "4,00 €",
           "group": "Χυμοί"
         }
       ]
@@ -301,25 +301,25 @@
         {
           "id": "p7-400",
           "name": "Κλασικό, 400 ml",
-          "price": "",
+          "price": "5,00 €",
           "group": "Κλασικά"
         },
         {
           "id": "p7-600",
           "name": "Κλασικό, 600 ml",
-          "price": "",
+          "price": "6,50 €",
           "group": "Κλασικά"
         },
         {
           "id": "p7-1000",
           "name": "Κλασικό, 1000 ml",
-          "price": "",
+          "price": "9,00 €",
           "group": "Κλασικά"
         },
         {
           "id": "p7-freak",
           "name": "Freakshake, 600 ml",
-          "price": "",
+          "price": "6,50 €",
           "group": "Freakshake"
         }
       ]
