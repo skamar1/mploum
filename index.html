@@ -29,6 +29,7 @@
       <a href="#serviroume">Τι σερβίρουμε</a>
       <a href="#filosofia">Φιλοσοφία</a>
       <a href="katalogos/">Κατάλογος</a>
+      <a href="giortina/">Γιορτινά</a>
       <a href="#episkepsi">Ασήμι</a>
     </nav>
   </header>
@@ -155,9 +156,33 @@
       <a class="logo" href="./"><img src="assets/logo.svg" alt="mploum" width="1164" height="1168"></a>
       <p class="foot-place">Ασήμι</p>
       <a href="katalogos/">Κατάλογος</a>
+      <a href="giortina/">Γιορτινά</a>
       <a class="foot-phone" href="tel:+302893032934">28930 32934</a>
     </div>
   </footer>
+
+  <!-- Γιορτινές προπαραγγελίες: αφαίρεσε αυτό το <dialog> όταν τελειώσουν οι γιορτές -->
+  <dialog class="holiday-dialog" id="giortina-modal" closedby="any" aria-labelledby="giortina-modal-title">
+    <div class="holiday-dialog-body">
+      <div class="holiday-dialog-top">
+        <p class="festive-kicker">Γιορτινές Προπαραγγελίες</p>
+        <button class="holiday-close" type="button" data-close aria-label="Κλείσιμο">×</button>
+      </div>
+      <h1 id="giortina-modal-title">Οι γιορτές γίνονται πιο γλυκές στο <em>mploum!</em></h1>
+      <p class="lead">Δεχόμαστε προπαραγγελίες για τις γιορτινές σας ημέρες και όχι μόνο.</p>
+      <ul class="holiday-highlights">
+        <li><span>Προφιτερόλ σε 6 γεύσεις</span><span>1,5 κιλό</span></li>
+        <li><span>Εκμέκ, Black Forest, Cheesecake &amp; Τιραμισού</span><span>1,4 – 1,5 κιλό</span></li>
+        <li><span>Γαλακτομπούρεκο, Μπακλαβάς, Μους &amp; Μπουγάτσα</span><span>800 γρ. – 1,2 κιλό</span></li>
+        <li><span>Βασιλόπιτα, Κουραμπιέδες &amp; Μελομακάρονα</span><span>Κατά παραγγελία</span></li>
+      </ul>
+      <div class="holiday-dialog-actions">
+        <a class="btn btn--festive" href="giortina/" autofocus>Δες τα γιορτινά γλυκά</a>
+        <a class="holiday-phone" href="tel:+302893032934">28930 32934</a>
+      </div>
+      <button class="holiday-later" type="button" data-close>Συνέχεια στη σελίδα</button>
+    </div>
+  </dialog>
 
   <script>
     (function () {
@@ -166,6 +191,8 @@
       if (!veil) return;
       if (!root.classList.contains("opening")) {
         veil.remove();
+        window.__mploumOpened = true;
+        window.dispatchEvent(new CustomEvent("mploum:opened"));
         return;
       }
       var lock = veil.querySelector(".veil-lockup");
@@ -179,6 +206,8 @@
         root.classList.add("is-in");
         root.classList.remove("opening");
         veil.remove();
+        window.__mploumOpened = true;
+        window.dispatchEvent(new CustomEvent("mploum:opened"));
       }
 
       function fly() {
@@ -351,6 +380,93 @@
       a.click();
       URL.revokeObjectURL(a.href);
     });
+
+    (function () {
+      const modal = document.getElementById("giortina-modal");
+      if (!modal || typeof modal.showModal !== "function") return;
+      const SEEN_KEY = "mploum-giortina-seen";
+      const forceOpen = new URLSearchParams(location.search).has("popup");
+
+      let supportsDisplayTransition;
+      function canTransitionDisplay() {
+        if (supportsDisplayTransition !== undefined) return supportsDisplayTransition;
+        if (!window.CSS || !CSS.supports || !CSS.supports("transition-behavior", "allow-discrete") || !document.body) {
+          return false;
+        }
+        const probe = document.createElement("div");
+        probe.style.cssText = "transition: display 1s allow-discrete !important; display: block;";
+        document.body.appendChild(probe);
+        getComputedStyle(probe).display;
+        probe.style.display = "none";
+        supportsDisplayTransition = getComputedStyle(probe).display === "block";
+        probe.remove();
+        return supportsDisplayTransition;
+      }
+
+      function supportsTopLayerExit() {
+        return Boolean(window.CSS && CSS.supports && CSS.supports("overlay", "auto") && canTransitionDisplay());
+      }
+
+      async function closeModal() {
+        if (!modal.open || modal.hasAttribute("data-closing")) return;
+        if (!supportsTopLayerExit()) {
+          modal.setAttribute("data-closing", "");
+          const animations = typeof modal.getAnimations === "function" ? modal.getAnimations({ subtree: true }) : [];
+          if (animations.length > 0) {
+            await Promise.race([
+              Promise.allSettled(animations.map((a) => a.finished)),
+              new Promise((r) => setTimeout(r, 600))
+            ]);
+          }
+          if (!modal.hasAttribute("data-closing")) return;
+          modal.removeAttribute("data-closing");
+        }
+        modal.close();
+      }
+
+      modal.querySelectorAll("[data-close]").forEach((btn) => {
+        btn.addEventListener("click", () => closeModal());
+      });
+
+      modal.addEventListener("cancel", (event) => {
+        if (!supportsTopLayerExit()) {
+          event.preventDefault();
+          closeModal();
+        }
+      });
+
+      modal.addEventListener("close", () => {
+        modal.returnValue = "";
+        try { sessionStorage.setItem(SEEN_KEY, "1"); } catch (e) {}
+      });
+
+      if (!("closedBy" in HTMLDialogElement.prototype)) {
+        const outside = (e) => {
+          const r = modal.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        modal.addEventListener("pointerdown", (e) => { pressedOutside = outside(e); });
+        modal.addEventListener("pointerup", (e) => {
+          if (pressedOutside && outside(e)) closeModal();
+        });
+      }
+
+      function scheduleOpen() {
+        let alreadySeen = false;
+        try { alreadySeen = sessionStorage.getItem(SEEN_KEY) === "1"; } catch (e) {}
+        if (!forceOpen && alreadySeen) return;
+        const delay = reduce ? 250 : 850;
+        window.setTimeout(() => {
+          if (modal.open) return;
+          try { sessionStorage.setItem(SEEN_KEY, "1"); } catch (e) {}
+          modal.showModal();
+        }, delay);
+      }
+
+      if (window.__mploumOpened) scheduleOpen();
+      else window.addEventListener("mploum:opened", scheduleOpen, { once: true });
+    })();
   </script>
 </body>
 </html>
