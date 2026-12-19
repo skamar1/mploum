@@ -368,37 +368,37 @@
         {
           "id": "p13-1",
           "name": "1 μπάλα",
-          "price": "",
+          "price": "2,50 €",
           "group": "Μπάλες"
         },
         {
           "id": "p13-2",
           "name": "2 μπάλες",
-          "price": "",
+          "price": "4,50 €",
           "group": "Μπάλες"
         },
         {
           "id": "p13-3",
           "name": "3 μπάλες",
-          "price": "",
+          "price": "6,00 €",
           "group": "Μπάλες"
         },
         {
           "id": "p13-c1",
           "name": "Κύπελλο, 1 μπάλα",
-          "price": "",
+          "price": "3,50 €",
           "group": "Κύπελλο"
         },
         {
           "id": "p13-c2",
           "name": "Κύπελλο, 2 μπάλες",
-          "price": "",
+          "price": "5,50 €",
           "group": "Κύπελλο"
         },
         {
           "id": "p13-c3",
           "name": "Κύπελλο, 3 μπάλες",
-          "price": "",
+          "price": "7,50 €",
           "group": "Κύπελλο"
         }
       ]
@@ -410,17 +410,17 @@
         {
           "id": "p14-atomiko",
           "name": "Ατομικό",
-          "price": ""
+          "price": "5,00 €"
         },
         {
           "id": "p14-miso",
           "name": "Μισό κιλό",
-          "price": ""
+          "price": "10,00 €"
         },
         {
           "id": "p14-kilo",
           "name": "Ένα κιλό",
-          "price": ""
+          "price": "19,00 €"
         }
       ]
     },
@@ -482,57 +482,57 @@
         {
           "id": "p17-1",
           "name": "All time Classic",
-          "price": ""
+          "price": "5,00 €"
         },
         {
           "id": "p17-2",
           "name": "Chocco Mploum Special",
-          "price": ""
+          "price": "5,90 €"
         },
         {
           "id": "p17-3",
           "name": "Classic Chocco",
-          "price": ""
+          "price": "5,50 €"
         },
         {
           "id": "p17-4",
           "name": "Oreo Trouble",
-          "price": ""
+          "price": "5,60 €"
         },
         {
           "id": "p17-5",
           "name": "Amazing Lilla",
-          "price": ""
+          "price": "5,50 €"
         },
         {
           "id": "p17-6",
           "name": "Crazy Lotus",
-          "price": ""
+          "price": "5,60 €"
         },
         {
           "id": "p17-7",
           "name": "Ferrero Passion",
-          "price": ""
+          "price": "5,50 €"
         },
         {
           "id": "p17-8",
           "name": "Bueno Fire",
-          "price": ""
+          "price": "5,50 €"
         },
         {
           "id": "p17-9",
           "name": "Dubai Style",
-          "price": ""
+          "price": "5,90 €"
         },
         {
           "id": "p17-10",
           "name": "Banoffee Day",
-          "price": ""
+          "price": "5,50 €"
         },
         {
           "id": "p17-11",
           "name": "Snickers Please",
-          "price": ""
+          "price": "5,90 €"
         }
       ]
     },
@@ -543,163 +543,163 @@
         {
           "id": "p18-w1",
           "name": "Βάφλα με ζάχαρη και κανέλα",
-          "price": "",
+          "price": "5,00 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w2",
           "name": "Βάφλα με κλασική πραλίνα",
-          "price": "",
+          "price": "5,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w3",
           "name": "Βάφλα με κλασική πραλίνα και 1 μπάλα παγωτό",
-          "price": "",
+          "price": "7,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w4",
           "name": "Βάφλα με κλασική πραλίνα και φρούτα",
-          "price": "",
+          "price": "6,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w5",
           "name": "Oreo Trouble",
-          "price": "",
+          "price": "6,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w6",
           "name": "Crazy Lotus",
-          "price": "",
+          "price": "7,00 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w7",
           "name": "Ferrero Passion",
-          "price": "",
+          "price": "7,00 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w8",
           "name": "Red Passion",
-          "price": "",
+          "price": "6,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w9",
           "name": "Bueno Explosion",
-          "price": "",
+          "price": "6,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w10",
           "name": "Choco Mploum",
-          "price": "",
+          "price": "7,00 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w11",
           "name": "Snickers Please",
-          "price": "",
+          "price": "6,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w12",
           "name": "Amazing Lilla",
-          "price": "",
+          "price": "6,50 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w13",
           "name": "Black Forest",
-          "price": "",
+          "price": "7,00 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-w14",
           "name": "Dubai Style",
-          "price": "",
+          "price": "7,00 €",
           "group": "Βάφλες"
         },
         {
           "id": "p18-c1",
           "name": "Κρέπα με κλασική πραλίνα",
-          "price": "",
+          "price": "4,50 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c2",
           "name": "Κρέπα με κλασική πραλίνα και μπισκότο",
-          "price": "",
+          "price": "5,50 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c3",
           "name": "Κρέπα με κλασική πραλίνα και φρούτα",
-          "price": "",
+          "price": "5,90 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c4",
           "name": "Κρέπα με μέλι, κανέλα και καρύδια",
-          "price": "",
+          "price": "5,00 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c5",
           "name": "Oreo Trouble",
-          "price": "",
+          "price": "6,50 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c6",
           "name": "Crazy Lotus",
-          "price": "",
+          "price": "6,50 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c7",
           "name": "Dubai Style",
-          "price": "",
+          "price": "7,00 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c8",
           "name": "Red Passion",
-          "price": "",
+          "price": "7,00 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c9",
           "name": "Bueno Explosion",
-          "price": "",
+          "price": "6,50 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c10",
           "name": "Ferrero Passion",
-          "price": "",
+          "price": "7,00 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c11",
           "name": "Choco Mploum",
-          "price": "",
+          "price": "6,50 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c12",
           "name": "Snickers Please",
-          "price": "",
+          "price": "7,00 €",
           "group": "Κρέπες ή πανκέικ"
         },
         {
           "id": "p18-c13",
           "name": "Amazing Lilla",
-          "price": "",
+          "price": "6,50 €",
           "group": "Κρέπες ή πανκέικ"
         }
       ]
@@ -711,109 +711,109 @@
         {
           "id": "p19-b1",
           "name": "Βάφλα",
-          "price": "",
+          "price": "3,50 €",
           "group": "Βάση"
         },
         {
           "id": "p19-b2",
           "name": "Κρέπα",
-          "price": "",
+          "price": "3,50 €",
           "group": "Βάση"
         },
         {
           "id": "p19-b3",
           "name": "Πανκέικ",
-          "price": "",
+          "price": "3,50 €",
           "group": "Βάση"
         },
         {
           "id": "p19-b4",
           "name": "Λουκουμάς",
-          "price": "",
+          "price": "3,00 €",
           "group": "Βάση"
         },
         {
           "id": "p19-y1",
           "name": "Μπισκότο Πτι Μπερ",
-          "price": "",
+          "price": "0,60 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y2",
           "name": "Μπισκότο Oreo",
-          "price": "",
+          "price": "0,70 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y3",
           "name": "Μπισκότο Lotus",
-          "price": "",
+          "price": "0,90 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y4",
           "name": "Αμύγδαλο",
-          "price": "",
+          "price": "1,10 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y5",
           "name": "Φιστίκι",
-          "price": "",
+          "price": "1,00 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y6",
           "name": "Φουντούκι",
-          "price": "",
+          "price": "1,30 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y7",
           "name": "Φιστίκι Αιγίνης",
-          "price": "",
+          "price": "1,50 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y8",
           "name": "Καρύδια",
-          "price": "",
+          "price": "1,20 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y9",
           "name": "Ινδοκάρυδο",
-          "price": "",
+          "price": "0,80 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y10",
           "name": "Smarties",
-          "price": "",
+          "price": "1,00 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y11",
           "name": "Τραγανό ρύζι σοκολάτας",
-          "price": "",
+          "price": "1,00 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-y12",
           "name": "Κομματάκια μπράουνι",
-          "price": "",
+          "price": "1,00 €",
           "group": "Υλικά"
         },
         {
           "id": "p19-ice",
           "name": "Μία μπάλα παγωτό",
-          "price": "",
+          "price": "2,50 €",
           "group": "Παγωτό"
         },
         {
           "id": "p19-f1",
           "name": "Μπανάνα",
-          "price": "",
+          "price": "0,90 €",
           "group": "Φρέσκα φρούτα"
         },
         {
@@ -825,127 +825,127 @@
         {
           "id": "p19-p1",
           "name": "Πραλίνα φουντουκιού",
-          "price": "",
+          "price": "1,00 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p2",
           "name": "Πραλίνα υγείας",
-          "price": "",
+          "price": "1,00 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p3",
           "name": "Πραλίνα Bueno",
-          "price": "",
+          "price": "1,20 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p4",
           "name": "Πραλίνα φιστίκι",
-          "price": "",
+          "price": "1,30 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p5",
           "name": "Πραλίνα φράουλα",
-          "price": "",
+          "price": "1,00 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p6",
           "name": "Πραλίνα Ferrero",
-          "price": "",
+          "price": "1,30 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p7",
           "name": "Πραλίνα Lotus",
-          "price": "",
+          "price": "1,30 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p8",
           "name": "Πραλίνα σοκοφρέτα",
-          "price": "",
+          "price": "1,20 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p9",
           "name": "Πραλίνα μπανάνα",
-          "price": "",
+          "price": "1,10 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p10",
           "name": "Πραλίνα λευκή Oreo",
-          "price": "",
+          "price": "1,20 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p11",
           "name": "Πραλίνα γάλακτος Oreo",
-          "price": "",
+          "price": "1,00 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p12",
           "name": "Καραμέλα βουτύρου",
-          "price": "",
+          "price": "1,00 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p13",
           "name": "Μέλι",
-          "price": "",
+          "price": "1,00 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-p14",
           "name": "Φιστικοβούτυρο",
-          "price": "",
+          "price": "1,00 €",
           "group": "Πραλίνες"
         },
         {
           "id": "p19-m1",
           "name": "Caprice",
-          "price": "",
+          "price": "1,20 €",
           "group": "Premium υλικά"
         },
         {
           "id": "p19-m2",
           "name": "Bueno σοκολάτα",
-          "price": "",
+          "price": "1,40 €",
           "group": "Premium υλικά"
         },
         {
           "id": "p19-m3",
           "name": "Snickers",
-          "price": "",
+          "price": "1,40 €",
           "group": "Premium υλικά"
         },
         {
           "id": "p19-m4",
           "name": "Twix",
-          "price": "",
+          "price": "1,40 €",
           "group": "Premium υλικά"
         },
         {
           "id": "p19-m5",
           "name": "Kinder σοκολάτα",
-          "price": "",
+          "price": "1,20 €",
           "group": "Premium υλικά"
         },
         {
           "id": "p19-m6",
           "name": "Bounty",
-          "price": "",
+          "price": "1,20 €",
           "group": "Premium υλικά"
         },
         {
           "id": "p19-m7",
           "name": "Lilla Pause",
-          "price": "",
+          "price": "1,40 €",
           "group": "Premium υλικά"
         }
       ]
@@ -957,19 +957,19 @@
         {
           "id": "p20-c1",
           "name": "Γαλοπούλα",
-          "price": "",
+          "price": "7,00 €",
           "group": "Αλμυρές κρέπες"
         },
         {
           "id": "p20-c2",
           "name": "Ζαμπόν",
-          "price": "",
+          "price": "7,00 €",
           "group": "Αλμυρές κρέπες"
         },
         {
           "id": "p20-c3",
           "name": "Ελληνική",
-          "price": "",
+          "price": "7,00 €",
           "group": "Αλμυρές κρέπες"
         },
         {
@@ -981,61 +981,61 @@
         {
           "id": "p20-c5",
           "name": "Mploum Volcano",
-          "price": "",
+          "price": "7,80 €",
           "group": "Αλμυρές κρέπες"
         },
         {
           "id": "p20-c6",
           "name": "Mploum Special",
-          "price": "",
+          "price": "7,80 €",
           "group": "Αλμυρές κρέπες"
         },
         {
           "id": "p20-c7",
           "name": "Γιαννιώτικη",
-          "price": "",
+          "price": "7,00 €",
           "group": "Αλμυρές κρέπες"
         },
         {
           "id": "p20-c8",
           "name": "Κοτομπουκίτσα",
-          "price": "",
+          "price": "7,00 €",
           "group": "Αλμυρές κρέπες"
         },
         {
           "id": "p20-s1",
           "name": "Τυρί γαλοπούλα",
-          "price": "",
+          "price": "3,50 €",
           "group": "Σάντουιτς"
         },
         {
           "id": "p20-s2",
           "name": "Τυρί ζαμπόν",
-          "price": "",
+          "price": "3,50 €",
           "group": "Σάντουιτς"
         },
         {
           "id": "p20-s3",
           "name": "Special",
-          "price": "",
+          "price": "4,00 €",
           "group": "Σάντουιτς"
         },
         {
           "id": "p20-s4",
           "name": "Κοτομπουκιά",
-          "price": "",
+          "price": "4,00 €",
           "group": "Σάντουιτς"
         },
         {
           "id": "p20-s5",
           "name": "Κοτόπουλο μπάρμπεκιου",
-          "price": "",
+          "price": "4,00 €",
           "group": "Σάντουιτς"
         },
         {
           "id": "p20-s6",
           "name": "Μεσογειακό",
-          "price": "",
+          "price": "4,00 €",
           "group": "Σάντουιτς"
         },
         {
@@ -1053,37 +1053,37 @@
         {
           "id": "p21-n1",
           "name": "Club Sandwich",
-          "price": "",
+          "price": "6,50 €",
           "group": "Snack"
         },
         {
           "id": "p21-n2",
           "name": "Chicken Club",
-          "price": "",
+          "price": "7,50 €",
           "group": "Snack"
         },
         {
           "id": "p21-n3",
           "name": "Classic Burger",
-          "price": "",
+          "price": "7,50 €",
           "group": "Snack"
         },
         {
           "id": "p21-n4",
           "name": "Bacon Burger",
-          "price": "",
+          "price": "7,50 €",
           "group": "Snack"
         },
         {
           "id": "p21-n5",
           "name": "Κοτομπουκιές",
-          "price": "",
+          "price": "8,00 €",
           "group": "Snack"
         },
         {
           "id": "p21-n6",
           "name": "Πατάτες τηγανιτές",
-          "price": "",
+          "price": "3,00 €",
           "group": "Snack"
         },
         {
@@ -1137,25 +1137,25 @@
         {
           "id": "p22-d4",
           "name": "Sprite",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d5",
           "name": "Fanta πορτοκάλι",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d6",
           "name": "Fanta λεμόνι",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d7",
           "name": "Schweppes σόδα",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
@@ -1167,7 +1167,7 @@
         {
           "id": "p22-d9",
           "name": "Schweppes pink grapefruit",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
@@ -1179,13 +1179,13 @@
         {
           "id": "p22-d11",
           "name": "Ice tea ροδάκινο",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d12",
           "name": "Ice tea λεμόνι",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
@@ -1203,7 +1203,7 @@
         {
           "id": "p22-d15",
           "name": "Red Bull",
-          "price": "",
+          "price": "2,50 €",
           "group": "Αναψυκτικά"
         },
         {
@@ -1215,19 +1215,19 @@
         {
           "id": "p22-d17",
           "name": "Hell",
-          "price": "",
+          "price": "1,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d18",
           "name": "Νερό 500 ml",
-          "price": "",
+          "price": "0,50 €",
           "group": "Αναψυκτικά"
         },
         {
           "id": "p22-d19",
           "name": "Ανθρακούχο νερό",
-          "price": "",
+          "price": "1,00 €",
           "group": "Αναψυκτικά"
         },
         {
@@ -1239,19 +1239,19 @@
         {
           "id": "p22-j1",
           "name": "Amita πορτοκάλι",
-          "price": "",
+          "price": "1,50 €",
           "group": "Χυμοί"
         },
         {
           "id": "p22-j2",
           "name": "Amita motion",
-          "price": "",
+          "price": "1,50 €",
           "group": "Χυμοί"
         },
         {
           "id": "p22-j3",
           "name": "Amita ροδάκινο",
-          "price": "",
+          "price": "1,50 €",
           "group": "Χυμοί"
         },
         {
@@ -1293,13 +1293,13 @@
         {
           "id": "p22-k1",
           "name": "Άλφα",
-          "price": "",
+          "price": "2,00 €",
           "group": "Μπύρες"
         },
         {
           "id": "p22-k2",
           "name": "Fix",
-          "price": "",
+          "price": "2,00 €",
           "group": "Μπύρες"
         },
         {
