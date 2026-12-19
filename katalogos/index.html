@@ -21,13 +21,12 @@
   <main class="container">
     <div class="stage">
       <button class="turn" type="button" id="prev">Πίσω</button>
-      <img class="sheet" id="sheet" src="../assets/pages/01.jpg" width="1054" height="1492" alt="Εξώφυλλο, σελίδα 1 από 22" fetchpriority="high">
+      <div class="sheet-frame" id="frame">
+        <img class="sheet" id="sheet" src="../assets/pages/01.jpg" width="1054" height="1492" alt="Εξώφυλλο, σελίδα 1 από 22" fetchpriority="high">
+        <div class="on-sheet-layer" id="sheet-prices" aria-hidden="true"></div>
+      </div>
       <button class="turn" type="button" id="next">Μπρος</button>
     </div>
-    <section class="prices" id="prices" hidden>
-      <h2>Τιμές</h2>
-      <div class="price-list" id="price-list"></div>
-    </section>
     <nav class="jumps" id="jumps" aria-label="Σελίδες"></nav>
     <noscript>
       <div class="stack">

@@ -24,6 +24,7 @@ const pages = [
 ];
 
 const sheet = document.getElementById("sheet");
+const frame = document.getElementById("frame");
 const leaf = document.getElementById("leaf");
 const count = document.getElementById("count");
 const prev = document.getElementById("prev");
@@ -45,36 +46,31 @@ pages.forEach((title, i) => {
 });
 
 let priceDoc = null;
+let spots = null;
+
+function fitType() {
+  if (!frame || !sheet.clientHeight) return;
+  frame.style.setProperty("--sheet-h", sheet.clientHeight + "px");
+}
 
 function renderPrices() {
-  const box = document.getElementById("prices");
-  const list = document.getElementById("price-list");
-  if (!box || !list) return;
+  const layer = document.getElementById("sheet-prices");
+  if (!layer) return;
+  layer.replaceChildren();
   const page = priceDoc && priceDoc.pages.find((entry) => entry.page === index + 1);
-  const items = page ? page.items.filter((item) => item.price.trim()) : [];
-  list.replaceChildren();
-  if (!items.length) {
-    box.hidden = true;
-    return;
-  }
-  let group = "";
-  items.forEach((item) => {
-    if (item.group && item.group !== group) {
-      const heading = document.createElement("h3");
-      heading.textContent = item.group;
-      list.append(heading);
-      group = item.group;
-    }
-    const row = document.createElement("div");
-    row.className = "price-row";
-    const name = document.createElement("span");
-    name.textContent = item.name;
-    const value = document.createElement("span");
-    value.textContent = item.price.trim();
-    row.append(name, value);
-    list.append(row);
+  if (!page || !spots) return;
+  page.items.forEach((item) => {
+    const price = (item.price || "").trim();
+    const spot = spots[item.id];
+    if (!price || !spot) return;
+    const el = document.createElement("span");
+    el.className = "on-sheet" + (spot.align === "center" ? " is-center" : "");
+    el.style.left = spot.x + "%";
+    el.style.top = spot.y + "%";
+    el.style.background = spot.paper;
+    el.textContent = price;
+    layer.append(el);
   });
-  box.hidden = false;
 }
 
 function paint(i) {
@@ -102,6 +98,17 @@ fetch("../prices.json", { cache: "no-store" })
   })
   .catch(() => {});
 
+fetch("../assets/price-spots.json", { cache: "no-store" })
+  .then((response) => (response.ok ? response.json() : null))
+  .then((data) => {
+    spots = data;
+    renderPrices();
+  })
+  .catch(() => {});
+
+sheet.addEventListener("load", fitType);
+window.addEventListener("resize", fitType);
+
 function go(i) {
   const nextIndex = Math.max(0, Math.min(pages.length - 1, i));
   if (nextIndex === index && sheet.getAttribute("data-ready") === "1") return;
@@ -115,13 +122,13 @@ function go(i) {
     apply();
     return;
   }
-  sheet.classList.add("is-leave");
+  frame.classList.add("is-leave");
   window.setTimeout(() => {
     apply();
-    sheet.classList.remove("is-leave");
-    sheet.classList.add("is-enter");
+    frame.classList.remove("is-leave");
+    frame.classList.add("is-enter");
     requestAnimationFrame(() => {
-      requestAnimationFrame(() => sheet.classList.remove("is-enter"));
+      requestAnimationFrame(() => frame.classList.remove("is-enter"));
     });
   }, 300);
 }

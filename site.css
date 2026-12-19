@@ -536,36 +536,46 @@ section[id] { scroll-margin-top: 5.5rem; }
 .turn:active { background: var(--color-paper-3); }
 .turn:disabled { opacity: 0.4; cursor: not-allowed; }
 
+.sheet-frame {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  justify-self: center;
+  transition: transform 520ms var(--ease-out), opacity 320ms var(--ease-out);
+}
+
+.sheet-frame.is-leave { transform: translate3d(-12%, 0, 0); opacity: 0; }
+.sheet-frame.is-enter { transform: translate3d(10%, 0, 0); opacity: 0; transition: none; }
+
 .sheet {
+  display: block;
   width: auto;
   max-width: 100%;
   max-height: calc(100svh - 12rem);
   margin-inline: auto;
   border: var(--rule-hair) solid var(--color-rule);
-  transition: transform 520ms var(--ease-out), opacity 320ms var(--ease-out);
 }
 
-.sheet.is-leave { transform: translate3d(-12%, 0, 0); opacity: 0; }
-.sheet.is-enter { transform: translate3d(10%, 0, 0); opacity: 0; transition: none; }
+.on-sheet-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
 
-.prices { margin-top: var(--space-lg); }
-.prices h2 { font-size: var(--text-title); }
-.price-list { margin-top: var(--space-md); }
-.price-list h3 {
-  margin: var(--space-lg) 0 0;
-  font-size: var(--text-sm);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+.on-sheet {
+  position: absolute;
+  transform: translate(-100%, -54%);
+  padding: 0.05em 0.16em 0.02em;
+  color: #241812;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: calc(var(--sheet-h, 800px) * 0.0145);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  white-space: nowrap;
 }
-.price-row {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--space-md);
-  align-items: baseline;
-  padding-block: var(--space-sm);
-  border-bottom: var(--rule-hair) solid var(--color-rule);
-}
-.price-row span:last-child { font-variant-numeric: tabular-nums; }
+
+.on-sheet.is-center { transform: translate(-50%, -50%); }
 
 .admin { padding-block: var(--space-xl); }
 .admin h1 { font-size: var(--text-section); }
@@ -1281,7 +1291,7 @@ section[id] { scroll-margin-top: 5.5rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sheet, .layer, .layer.on, .layer.is-out, .layer img, .meter,
+  .sheet, .sheet-frame, .layer, .layer.on, .layer.is-out, .layer img, .meter,
   .veil-lockup,
   .hero h1, .hero .lead, .hero .tag, .hero .btn, .hero .textlink,
   .menu-grid.rise, .credo-grid.rise, .code-grid.rise {
